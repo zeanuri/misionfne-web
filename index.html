@@ -11,7 +11,7 @@
 <meta property="og:description" content="Consulte cada proyecto presentado al Fondo y el estado de su tramitación.">
 <meta name="theme-color" content="#16294d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22%2316294d%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%235b79b0%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2232%22%20rx%3D%2212%22%20ry%3D%2230%22%2F%3E%3Cpath%20d%3D%22M2%2032h60M7%2017h50M7%2047h50%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M29%2012h6v12h10v6H35v22h-6V30H19v-6h10z%22%20fill%3D%22%23e3b04b%22%2F%3E%3C%2Fsvg%3E">
-<meta name="huella" content="dc422605be24e9566685a71edf01501c9afa14a0cfe9f970ef2bff54e4043ca7">
+<meta name="huella" content="c4d9bbccff7d9eba25e450aab1bfe6fb0ddb3cca5990bfd5e5aa914d5d5992f4">
 <style>
 :root { --bg: #f6f4ef; --card: #fff; --line: #e6e1d6; --fg: #1a2233; --fg-2: #3c4658; --mut: #6b7385; --acc: #1f4e8c; --oro: #b8862b;
   --hero: #16294d; --hero-2: #1f3b6e; --hero-fg: #f4efe4; --hero-mut: #b9c3d8;
@@ -224,9 +224,9 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
         <div class="campo"><input id="nsol" inputmode="numeric" autocomplete="off" placeholder="Número de solicitud"><button type="submit">Ver estado</button></div>
         <span class="msg" id="nsol-msg" hidden>No hay ninguna solicitud con ese número.</span>
       </form>
-      <dl class="cifras"><div><dt>Proyectos</dt><dd>669</dd></div><div><dt>Países</dt><dd>63</dd></div><div><dt>Continentes</dt><dd>4</dd></div></dl>
+      <dl class="cifras"><div><dt>Proyectos</dt><dd>670</dd></div><div><dt>Países</dt><dd>63</dd></div><div><dt>Continentes</dt><dd>4</dd></div></dl>
     </div>
-    <p class="proxima"><span>Próxima Comisión Asesora de Estudio y Resolución de Proyectos: <b>abril 2027</b></span></p>
+    <p class="proxima"><span>Próxima Comisión Asesora de Estudio y Resolución de Proyectos: <b>octubre 2027</b></span></p>
   </div>
 </header>
 <main class="wrap">
@@ -237,26 +237,31 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
   <div class="paso lleno"><button class="estado" type="button" data-filtro="En estudio" aria-pressed="false"><span class="n warn">22</span><span class="pill warn">En estudio</span><small>El proyecto tiene fecha de resolución y se estudia en el Fondo y su Comité Asesor.</small></button></div>
   <div class="paso lleno"><button class="estado" type="button" data-filtro="Aprobado" aria-pressed="false"><span class="n ok">374</span><span class="pill ok">Aprobado</span><small>La ayuda está aprobada y en trámite de pago.</small></button></div>
   <div class="paso"><button class="estado cero" type="button" data-filtro="Justificando" aria-pressed="false"><span class="n violet">0</span><span class="pill violet">Justificando</span><small>La ayuda se ha recibido; el proyecto está en marcha y pendiente de su informe final.</small></button></div>
-  <div class="paso"><button class="estado cero" type="button" data-filtro="Cerrado" aria-pressed="false"><span class="n mut">0</span><span class="pill mut">Cerrado</span><small>Solicitud terminada: justificada con su informe final o cerrada sin más trámite.</small></button></div>
+  <div class="paso lleno"><button class="estado" type="button" data-filtro="Cerrado" aria-pressed="false"><span class="n mut">2</span><span class="pill mut">Cerrado</span><small>Solicitud terminada: justificada con su informe final o cerrada sin más trámite.</small></button></div>
   <div class="rama" aria-hidden="true"></div>
-  <div class="paso rama-movil"><button class="estado" type="button" data-filtro="Denegado" aria-pressed="false"><span class="n mut">273</span><span class="pill mut">Denegado</span><small>La solicitud se ha estudiado y no recibe ayuda.</small></button></div>
+  <div class="paso rama-movil"><button class="estado" type="button" data-filtro="Denegado" aria-pressed="false"><span class="n mut">272</span><span class="pill mut">Denegado</span><small>La solicitud se ha estudiado y no recibe ayuda.</small></button></div>
 </div>
 <h2 id="lista">Proyectos</h2>
 <div class="barra">
   <input type="search" id="q" placeholder="Buscar por número, título, diócesis o país" aria-label="Buscar">
-  <div class="filtro"><span class="flab">Resolución</span><div class="chips" role="group" aria-label="Resolución"><button class="chip" type="button" data-sesion="abril 2027" data-proxima aria-pressed="false">abril 2027<em>22</em></button><button class="chip" type="button" data-sesion="octubre 2026" aria-pressed="true">octubre 2026<em>410</em></button><button class="chip" type="button" data-sesion="abril 2026" aria-pressed="false">abril 2026<em>281</em></button><button class="chip" type="button" data-sesion="octubre 2025" aria-pressed="false">octubre 2025<em>0</em></button><button class="chip" type="button" data-sesion="abril 2025" aria-pressed="false">abril 2025<em>0</em></button><button class="chip" type="button" data-sesion="octubre 2024" aria-pressed="false">octubre 2024<em>0</em></button></div></div>
-  <div class="filtro"><span class="flab">Continente</span><div class="chips" role="group" aria-label="Continente"><button class="chip" type="button" data-cont="" aria-pressed="true">Todos<em>669</em></button><button class="chip" type="button" data-cont="África" aria-pressed="false">África<em>400</em></button><button class="chip" type="button" data-cont="América" aria-pressed="false">América<em>182</em></button><button class="chip" type="button" data-cont="Asia" aria-pressed="false">Asia<em>78</em></button><button class="chip" type="button" data-cont="Europa" aria-pressed="false">Europa<em>9</em></button></div></div>
+  <div class="filtro"><span class="flab">Resolución</span><div class="chips" role="group" aria-label="Resolución"><button class="chip" type="button" data-sesion="octubre 2027" data-proxima aria-pressed="false">octubre 2027<em>0</em></button><button class="chip" type="button" data-sesion="abril 2027" aria-pressed="true">abril 2027<em>23</em></button><button class="chip" type="button" data-sesion="octubre 2026" aria-pressed="false">octubre 2026<em>410</em></button><button class="chip" type="button" data-sesion="abril 2026" aria-pressed="false">abril 2026<em>281</em></button><button class="chip" type="button" data-sesion="octubre 2025" aria-pressed="false">octubre 2025<em>0</em></button><button class="chip" type="button" data-sesion="abril 2025" aria-pressed="false">abril 2025<em>0</em></button></div></div>
+  <div class="filtro"><span class="flab">Continente</span><div class="chips" role="group" aria-label="Continente"><button class="chip" type="button" data-cont="" aria-pressed="true">Todos<em>670</em></button><button class="chip" type="button" data-cont="África" aria-pressed="false">África<em>401</em></button><button class="chip" type="button" data-cont="América" aria-pressed="false">América<em>182</em></button><button class="chip" type="button" data-cont="Asia" aria-pressed="false">Asia<em>78</em></button><button class="chip" type="button" data-cont="Europa" aria-pressed="false">Europa<em>9</em></button></div></div>
 </div>
 <section class="balance" id="balance" data-sin-t aria-live="polite">
-  <div class="b-cab"><small id="b-pre"></small><strong id="b-eti">octubre 2026</strong><span id="b-cont">Todos los continentes</span></div>
+  <div class="b-cab"><small id="b-pre"></small><strong id="b-eti">abril 2027</strong><span id="b-cont">Todos los continentes</span></div>
   <dl class="b-cifras" id="b-cifras"></dl>
   <div class="b-barra" id="b-barra"></div>
 </section>
-<p class="contador"><span id="total">669</span> proyectos</p>
+<p class="contador"><span id="total">670</span> proyectos</p>
 <div class="tabla">
 <table>
 <thead><tr><th aria-sort="descending"><button type="button" data-orden="numero">Número</button></th><th>Proyecto</th><th><button type="button" data-orden="diocesis">Diócesis</button></th><th><button type="button" data-orden="pais">País</button></th><th><button type="button" data-orden="estado">Estado</button></th><th title="Reunión del Comité Asesor que estudia el proyecto">Resolución</th><th title="Cantidad asignada sobre la solicitada, en lo aprobado">% asignado</th><th title="Mes en que se cerró la solicitud">Cerrado</th></tr></thead>
 <tbody>
+<tr data-estado="Cerrado" data-continente="África" data-numero="15000" data-resolucion="abril 2027"
+      data-diocesis="Malanje" data-pais="Angola" data-orden-estado="40" data-res="aprobado">
+      <td class="num"><a href="#15000" title="Ver la ficha de este proyecto">15000</a></td><td><b>Rehabilitación de la Casa Parroquial, en Cuale</b><div class="lugar">Malanje · Angola</div></td><td>Malanje</td><td>Angola</td>
+      <td><span class="pill mut">Cerrado</span><div class="motivo"><span class="pill ok">Justificado</span></div><div class="fechas">Resolución: abril 2027<br>Asignado: 67 %<br>Cerrado: noviembre 2026</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">67 %</td><td class="fecha">noviembre 2026</td></tr>
 <tr data-estado="Aprobado" data-continente="África" data-numero="12097" data-resolucion="octubre 2026"
       data-diocesis="Mahagi-Nyoka" data-pais="Rep. Dem. del Congo" data-orden-estado="20" data-res="aprobado">
       <td class="num"><a href="#12097" title="Ver la ficha de este proyecto">12097</a></td><td><b>Vehículo 4x4 para misión de primera necesidad</b><div class="lugar">Mahagi-Nyoka · Rep. Dem. del Congo</div></td><td>Mahagi-Nyoka</td><td>Rep. Dem. del Congo</td>
@@ -2065,8 +2070,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11498" data-resolucion="abril 2027"
       data-diocesis="Morogoro" data-pais="Tanzania" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11498" title="Ver la ficha de este proyecto">11498</a></td><td><b>Rehabilitación de la Casa Parroquial, en Ilonga</b><div class="lugar">Morogoro · Tanzania</div></td><td>Morogoro</td><td>Tanzania</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11498" data-resolucion="octubre 2026"
       data-diocesis="Morogoro" data-pais="Tanzania" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11498" title="Ver la ficha de este proyecto">11498</a></td><td><b>Rehabilitación de la Casa Parroquial, en Ilonga</b><div class="lugar">Morogoro · Tanzania</div></td><td>Morogoro</td><td>Tanzania</td>
@@ -2220,8 +2225,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11469" data-resolucion="abril 2027"
       data-diocesis="Idiofa" data-pais="Rep. Dem. del Congo" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11469" title="Ver la ficha de este proyecto">11469</a></td><td><b>Rehabilitación Vivienda en el Convento de las Religiosas, en Mwilambongo</b><div class="lugar">Idiofa · Rep. Dem. del Congo</div></td><td>Idiofa</td><td>Rep. Dem. del Congo</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11469" data-resolucion="octubre 2026"
       data-diocesis="Idiofa" data-pais="Rep. Dem. del Congo" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11469" title="Ver la ficha de este proyecto">11469</a></td><td><b>Rehabilitación Vivienda en el Convento de las Religiosas, en Mwilambongo</b><div class="lugar">Idiofa · Rep. Dem. del Congo</div></td><td>Idiofa</td><td>Rep. Dem. del Congo</td>
@@ -2240,8 +2245,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="América" data-numero="11467" data-resolucion="abril 2027"
       data-diocesis="Fort-Liberté" data-pais="Haití" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11467" title="Ver la ficha de este proyecto">11467</a></td><td><b>Rehabilitación de la Capilla de Miniére</b><div class="lugar">Fort-Liberté · Haití</div></td><td>Fort-Liberté</td><td>Haití</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="América" data-numero="11467" data-resolucion="octubre 2026"
       data-diocesis="Fort-Liberté" data-pais="Haití" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11467" title="Ver la ficha de este proyecto">11467</a></td><td><b>Rehabilitación de la Capilla de Miniére</b><div class="lugar">Fort-Liberté · Haití</div></td><td>Fort-Liberté</td><td>Haití</td>
@@ -2270,8 +2275,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="América" data-numero="11463" data-resolucion="abril 2027"
       data-diocesis="Fort-Liberté" data-pais="Haití" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11463" title="Ver la ficha de este proyecto">11463</a></td><td><b>Construcción Centro de Acogida para niños desfavorecidos, en Carice</b><div class="lugar">Fort-Liberté · Haití</div></td><td>Fort-Liberté</td><td>Haití</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="América" data-numero="11463" data-resolucion="octubre 2026"
       data-diocesis="Fort-Liberté" data-pais="Haití" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11463" title="Ver la ficha de este proyecto">11463</a></td><td><b>Construcción Centro de Acogida para niños desfavorecidos, en Carice</b><div class="lugar">Fort-Liberté · Haití</div></td><td>Fort-Liberté</td><td>Haití</td>
@@ -2465,8 +2470,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11424" data-resolucion="abril 2027"
       data-diocesis="Borgou" data-pais="Benín" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11424" title="Ver la ficha de este proyecto">11424</a></td><td><b>Construcción de un capilla en Kparo</b><div class="lugar">Borgou · Benín</div></td><td>Borgou</td><td>Benín</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11424" data-resolucion="octubre 2026"
       data-diocesis="Borgou" data-pais="Benín" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11424" title="Ver la ficha de este proyecto">11424</a></td><td><b>Construcción de un capilla en Kparo</b><div class="lugar">Borgou · Benín</div></td><td>Borgou</td><td>Benín</td>
@@ -2715,8 +2720,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11372" data-resolucion="abril 2027"
       data-diocesis="Singida" data-pais="Tanzania" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11372" title="Ver la ficha de este proyecto">11372</a></td><td><b>Formación de catequistas para la parroquia de Manyoni</b><div class="lugar">Singida · Tanzania</div></td><td>Singida</td><td>Tanzania</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11372" data-resolucion="octubre 2026"
       data-diocesis="Singida" data-pais="Tanzania" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11372" title="Ver la ficha de este proyecto">11372</a></td><td><b>Formación de catequistas para la parroquia de Manyoni</b><div class="lugar">Singida · Tanzania</div></td><td>Singida</td><td>Tanzania</td>
@@ -2765,8 +2770,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11364" data-resolucion="abril 2027"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11364" title="Ver la ficha de este proyecto">11364</a></td><td><b>Construcción de un Convento para las religiosas, Nyumanzi</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11364" data-resolucion="octubre 2026"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11364" title="Ver la ficha de este proyecto">11364</a></td><td><b>Construcción de un Convento para las religiosas, Nyumanzi</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
@@ -2860,8 +2865,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11345" data-resolucion="abril 2027"
       data-diocesis="Sumbe" data-pais="Angola" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11345" title="Ver la ficha de este proyecto">11345</a></td><td><b>Construcción Escuela Primaria San Francisco de Assis, en Alto Chingo</b><div class="lugar">Sumbe · Angola</div></td><td>Sumbe</td><td>Angola</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11345" data-resolucion="octubre 2026"
       data-diocesis="Sumbe" data-pais="Angola" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11345" title="Ver la ficha de este proyecto">11345</a></td><td><b>Construcción Escuela Primaria San Francisco de Assis, en Alto Chingo</b><div class="lugar">Sumbe · Angola</div></td><td>Sumbe</td><td>Angola</td>
@@ -2885,8 +2890,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11341" data-resolucion="abril 2027"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11341" title="Ver la ficha de este proyecto">11341</a></td><td><b>Aseos y Baños para la casa del Director del Centro de Formación Pastoral, en Maracha</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11341" data-resolucion="octubre 2026"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11341" title="Ver la ficha de este proyecto">11341</a></td><td><b>Aseos y Baños para la casa del Director del Centro de Formación Pastoral, en Maracha</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
@@ -3055,8 +3060,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11308" data-resolucion="abril 2027"
       data-diocesis="Tanga" data-pais="Tanzania" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11308" title="Ver la ficha de este proyecto">11308</a></td><td><b>Construcción de Casa General para las religiosas, en Kwamundolwa</b><div class="lugar">Tanga · Tanzania</div></td><td>Tanga</td><td>Tanzania</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11308" data-resolucion="octubre 2026"
       data-diocesis="Tanga" data-pais="Tanzania" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11308" title="Ver la ficha de este proyecto">11308</a></td><td><b>Construcción de Casa General para las religiosas, en Kwamundolwa</b><div class="lugar">Tanga · Tanzania</div></td><td>Tanga</td><td>Tanzania</td>
@@ -3070,8 +3075,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11307" data-resolucion="abril 2027"
       data-diocesis="Dar es Salaam" data-pais="Tanzania" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11307" title="Ver la ficha de este proyecto">11307</a></td><td><b>Vehículo para el Monasterio de Benedictinos, en Pugu</b><div class="lugar">Dar es Salaam · Tanzania</div></td><td>Dar es Salaam</td><td>Tanzania</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11307" data-resolucion="octubre 2026"
       data-diocesis="Dar es Salaam" data-pais="Tanzania" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11307" title="Ver la ficha de este proyecto">11307</a></td><td><b>Vehículo para el Monasterio de Benedictinos, en Pugu</b><div class="lugar">Dar es Salaam · Tanzania</div></td><td>Dar es Salaam</td><td>Tanzania</td>
@@ -3160,8 +3165,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11288" data-resolucion="abril 2027"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11288" title="Ver la ficha de este proyecto">11288</a></td><td><b>Formación de mujeres líderes para favorecer la Fe católica, en Lodonga</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11288" data-resolucion="octubre 2026"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11288" title="Ver la ficha de este proyecto">11288</a></td><td><b>Formación de mujeres líderes para favorecer la Fe católica, en Lodonga</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
@@ -3245,8 +3250,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="Asia" data-numero="11268" data-resolucion="abril 2027"
       data-diocesis="Sindhudurg" data-pais="India" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11268" title="Ver la ficha de este proyecto">11268</a></td><td><b>Construcción y Equipamiento de Instituto de Enseñanza, en Pondicherry</b><div class="lugar">Sindhudurg · India</div></td><td>Sindhudurg</td><td>India</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="Asia" data-numero="11268" data-resolucion="octubre 2026"
       data-diocesis="Sindhudurg" data-pais="India" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11268" title="Ver la ficha de este proyecto">11268</a></td><td><b>Construcción y Equipamiento de Instituto de Enseñanza, en Pondicherry</b><div class="lugar">Sindhudurg · India</div></td><td>Sindhudurg</td><td>India</td>
@@ -3380,8 +3385,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11242" data-resolucion="abril 2027"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11242" title="Ver la ficha de este proyecto">11242</a></td><td><b>Finalizar Construcción de la Iglesia, en Yivu</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11242" data-resolucion="octubre 2026"
       data-diocesis="Arua" data-pais="Uganda" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11242" title="Ver la ficha de este proyecto">11242</a></td><td><b>Finalizar Construcción de la Iglesia, en Yivu</b><div class="lugar">Arua · Uganda</div></td><td>Arua</td><td>Uganda</td>
@@ -3420,8 +3425,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11236" data-resolucion="abril 2027"
       data-diocesis="Kolwezi" data-pais="Rep. Dem. del Congo" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11236" title="Ver la ficha de este proyecto">11236</a></td><td><b>Motos (4) para la Pastoral, en Kapanga</b><div class="lugar">Kolwezi · Rep. Dem. del Congo</div></td><td>Kolwezi</td><td>Rep. Dem. del Congo</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11236" data-resolucion="octubre 2026"
       data-diocesis="Kolwezi" data-pais="Rep. Dem. del Congo" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11236" title="Ver la ficha de este proyecto">11236</a></td><td><b>Motos (4) para la Pastoral, en Kapanga</b><div class="lugar">Kolwezi · Rep. Dem. del Congo</div></td><td>Kolwezi</td><td>Rep. Dem. del Congo</td>
@@ -3435,8 +3440,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11235" data-resolucion="abril 2027"
       data-diocesis="Kolwezi" data-pais="Rep. Dem. del Congo" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11235" title="Ver la ficha de este proyecto">11235</a></td><td><b>Formación de Animadores Laicos, en Kasaji-Lueu</b><div class="lugar">Kolwezi · Rep. Dem. del Congo</div></td><td>Kolwezi</td><td>Rep. Dem. del Congo</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11235" data-resolucion="octubre 2026"
       data-diocesis="Kolwezi" data-pais="Rep. Dem. del Congo" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11235" title="Ver la ficha de este proyecto">11235</a></td><td><b>Formación de Animadores Laicos, en Kasaji-Lueu</b><div class="lugar">Kolwezi · Rep. Dem. del Congo</div></td><td>Kolwezi</td><td>Rep. Dem. del Congo</td>
@@ -3525,8 +3530,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11165" data-resolucion="abril 2027"
       data-diocesis="Arusha" data-pais="Tanzania" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11165" title="Ver la ficha de este proyecto">11165</a></td><td><b>Finalizar la Iglesia y Oficinas parroquiales, en Ngurdoto</b><div class="lugar">Arusha · Tanzania</div></td><td>Arusha</td><td>Tanzania</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11165" data-resolucion="octubre 2026"
       data-diocesis="Arusha" data-pais="Tanzania" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11165" title="Ver la ficha de este proyecto">11165</a></td><td><b>Finalizar la Iglesia y Oficinas parroquiales, en Ngurdoto</b><div class="lugar">Arusha · Tanzania</div></td><td>Arusha</td><td>Tanzania</td>
@@ -3545,8 +3550,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="Asia" data-numero="11160" data-resolucion="abril 2027"
       data-diocesis="Eluru" data-pais="India" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11160" title="Ver la ficha de este proyecto">11160</a></td><td><b>Vehículo para la Pastoral de la Comunidad, en Kurukkuru</b><div class="lugar">Eluru · India</div></td><td>Eluru</td><td>India</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="Asia" data-numero="11160" data-resolucion="octubre 2026"
       data-diocesis="Eluru" data-pais="India" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11160" title="Ver la ficha de este proyecto">11160</a></td><td><b>Vehículo para la Pastoral de la Comunidad, en Kurukkuru</b><div class="lugar">Eluru · India</div></td><td>Eluru</td><td>India</td>
@@ -3585,8 +3590,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="África" data-numero="11138" data-resolucion="abril 2027"
       data-diocesis="Konongo-Mamapong" data-pais="Ghana" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#11138" title="Ver la ficha de este proyecto">11138</a></td><td><b>Construcción del Tejado de la Iglesia, en Ahenkro</b><div class="lugar">Konongo-Mamapong · Ghana</div></td><td>Konongo-Mamapong</td><td>Ghana</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="11138" data-resolucion="octubre 2026"
       data-diocesis="Konongo-Mamapong" data-pais="Ghana" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#11138" title="Ver la ficha de este proyecto">11138</a></td><td><b>Construcción del Tejado de la Iglesia, en Ahenkro</b><div class="lugar">Konongo-Mamapong · Ghana</div></td><td>Konongo-Mamapong</td><td>Ghana</td>
@@ -3682,11 +3687,11 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
       <td class="num"><a href="#11057" title="Ver la ficha de este proyecto">11057</a></td><td><b>Construcción de Iglesia de Muparthipadu, en Attili</b><div class="lugar">Eluru · India</div></td><td>Eluru</td><td>India</td>
       <td><span class="pill mut">Denegado</span><div class="fechas">Resolución: abril 2026<br>Cerrado: abril 2026</div></td>
       <td class="fecha">abril 2026</td><td class="fecha">—</td><td class="fecha">abril 2026</td></tr>
-<tr data-estado="Denegado" data-continente="África" data-numero="11055" data-resolucion="octubre 2026"
-      data-diocesis="Lindi" data-pais="Tanzania" data-orden-estado="50" data-res="denegado">
+<tr data-estado="Cerrado" data-continente="África" data-numero="11055" data-resolucion="octubre 2026"
+      data-diocesis="Lindi" data-pais="Tanzania" data-orden-estado="40" data-res="cerrado">
       <td class="num"><a href="#11055" title="Ver la ficha de este proyecto">11055</a></td><td><b>Construcción de la Iglesia en Mchangani</b><div class="lugar">Lindi · Tanzania</div></td><td>Lindi</td><td>Tanzania</td>
-      <td><span class="pill mut">Denegado</span><div class="fechas">Resolución: octubre 2026<br>Cerrado: octubre 2026</div></td>
-      <td class="fecha">octubre 2026</td><td class="fecha">—</td><td class="fecha">octubre 2026</td></tr>
+      <td><span class="pill mut">Cerrado</span><div class="fechas">Resolución: octubre 2026<br>Cerrado: noviembre 2026</div></td>
+      <td class="fecha">octubre 2026</td><td class="fecha">—</td><td class="fecha">noviembre 2026</td></tr>
 <tr data-estado="Aprobado" data-continente="África" data-numero="11040" data-resolucion="abril 2026"
       data-diocesis="Isangi" data-pais="Rep. Dem. del Congo" data-orden-estado="20" data-res="aprobado">
       <td class="num"><a href="#11040" title="Ver la ficha de este proyecto">11040</a></td><td><b>Construcción de Muro y Equipamiento Radio diocesana</b><div class="lugar">Isangi · Rep. Dem. del Congo</div></td><td>Isangi</td><td>Rep. Dem. del Congo</td>
@@ -3705,8 +3710,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="Asia" data-numero="10969" data-resolucion="abril 2027"
       data-diocesis="Hyderabad" data-pais="India" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#10969" title="Ver la ficha de este proyecto">10969</a></td><td><b>Construcción de nuevo Presbiterio Iglesia St. Matias</b><div class="lugar">Hyderabad · India</div></td><td>Hyderabad</td><td>India</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="Asia" data-numero="10969" data-resolucion="octubre 2026"
       data-diocesis="Hyderabad" data-pais="India" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#10969" title="Ver la ficha de este proyecto">10969</a></td><td><b>Construcción de nuevo Presbiterio Iglesia St. Matias</b><div class="lugar">Hyderabad · India</div></td><td>Hyderabad</td><td>India</td>
@@ -3750,8 +3755,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="Asia" data-numero="10872" data-resolucion="abril 2027"
       data-diocesis="Sivagangai" data-pais="India" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#10872" title="Ver la ficha de este proyecto">10872</a></td><td><b>Construcción de Oratorio en el Centro de Salud Mental</b><div class="lugar">Sivagangai · India</div></td><td>Sivagangai</td><td>India</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="Asia" data-numero="10872" data-resolucion="octubre 2026"
       data-diocesis="Sivagangai" data-pais="India" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#10872" title="Ver la ficha de este proyecto">10872</a></td><td><b>Construcción de Oratorio en el Centro de Salud Mental</b><div class="lugar">Sivagangai · India</div></td><td>Sivagangai</td><td>India</td>
@@ -3765,8 +3770,8 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <tr data-estado="En estudio" data-continente="América" data-numero="10859" data-resolucion="abril 2027"
       data-diocesis="Floresta" data-pais="Brasil" data-orden-estado="10" data-res="estudio">
       <td class="num"><a href="#10859" title="Ver la ficha de este proyecto">10859</a></td><td><b>Vehículo para la pastoral parroquial, en Ibimirim</b><div class="lugar">Floresta · Brasil</div></td><td>Floresta</td><td>Brasil</td>
-      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: <span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></div></td>
-      <td class="fecha"><span class="prox" title="Próxima reunión del Comité Asesor">abril 2027</span></td><td class="fecha">—</td><td class="fecha">—</td></tr>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr class="hist" data-estado="Aplazado" data-continente="América" data-numero="10859" data-resolucion="octubre 2026"
       data-diocesis="Floresta" data-pais="Brasil" data-orden-estado="15" data-res="aplazado">
       <td class="num"><a href="#10859" title="Ver la ficha de este proyecto">10859</a></td><td><b>Vehículo para la pastoral parroquial, en Ibimirim</b><div class="lugar">Floresta · Brasil</div></td><td>Floresta</td><td>Brasil</td>
@@ -3827,7 +3832,7 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <div class="vacio" id="vacio" hidden>Ningún proyecto coincide con la búsqueda.</div>
 </div>
 </main>
-<footer><div class="wrap">Fondo Nueva Evangelización · <span id="act">Actualizado el 31 de octubre de 2026</span></div></footer>
+<footer><div class="wrap">Fondo Nueva Evangelización · <span id="act">Actualizado el 13 de noviembre de 2026</span></div></footer>
 <button class="arriba" id="arriba" type="button" aria-label="Volver arriba">↑</button>
 <dialog id="ficha" aria-labelledby="f-tit">
   <div class="f-cab"><span class="f-num" id="f-num"></span><button class="f-x" type="button" id="f-x" aria-label="Cerrar">×</button></div>
@@ -3857,7 +3862,7 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
   const botones = [...document.querySelectorAll('[data-filtro]')];
   const chips = [...document.querySelectorAll('[data-cont]')];
   const sesiones = [...document.querySelectorAll('[data-sesion]')];
-  let estado = '', resolucion = "octubre 2026", continente = '';
+  let estado = '', resolucion = "abril 2027", continente = '';
   const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const numeros = new Set(filas.map((f) => f.dataset.numero));
   const exacto = (t) => /^[0-9]+$/.test(t) && numeros.has(t);
