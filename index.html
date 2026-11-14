@@ -11,7 +11,7 @@
 <meta property="og:description" content="Consulte cada proyecto presentado al Fondo y el estado de su tramitación.">
 <meta name="theme-color" content="#16294d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22%2316294d%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%235b79b0%22%20stroke-width%3D%222%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2232%22%20rx%3D%2212%22%20ry%3D%2230%22%2F%3E%3Cpath%20d%3D%22M2%2032h60M7%2017h50M7%2047h50%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M29%2012h6v12h10v6H35v22h-6V30H19v-6h10z%22%20fill%3D%22%23e3b04b%22%2F%3E%3C%2Fsvg%3E">
-<meta name="huella" content="c4d9bbccff7d9eba25e450aab1bfe6fb0ddb3cca5990bfd5e5aa914d5d5992f4">
+<meta name="huella" content="02fda31df39f09f498699412a088b4ab78b9a1a4c20e4c75672ad15d1d575f40">
 <style>
 :root { --bg: #f6f4ef; --card: #fff; --line: #e6e1d6; --fg: #1a2233; --fg-2: #3c4658; --mut: #6b7385; --acc: #1f4e8c; --oro: #b8862b;
   --hero: #16294d; --hero-2: #1f3b6e; --hero-fg: #f4efe4; --hero-mut: #b9c3d8;
@@ -224,7 +224,7 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
         <div class="campo"><input id="nsol" inputmode="numeric" autocomplete="off" placeholder="Número de solicitud"><button type="submit">Ver estado</button></div>
         <span class="msg" id="nsol-msg" hidden>No hay ninguna solicitud con ese número.</span>
       </form>
-      <dl class="cifras"><div><dt>Proyectos</dt><dd>670</dd></div><div><dt>Países</dt><dd>63</dd></div><div><dt>Continentes</dt><dd>4</dd></div></dl>
+      <dl class="cifras"><div><dt>Proyectos</dt><dd>671</dd></div><div><dt>Países</dt><dd>63</dd></div><div><dt>Continentes</dt><dd>4</dd></div></dl>
     </div>
     <p class="proxima"><span>Próxima Comisión Asesora de Estudio y Resolución de Proyectos: <b>octubre 2027</b></span></p>
   </div>
@@ -234,7 +234,7 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <p class="sub">Pulse un estado para ver sus proyectos.</p>
 <div class="flujo" role="group" aria-label="Filtrar por estado">
   <div class="paso"><button class="estado cero" type="button" data-filtro="Recibida" aria-pressed="false"><span class="n info">0</span><span class="pill info">Recibida</span><small>La solicitud se ha recibido y está asignada a una próxima sesión; pasa a estudio un mes antes de la reunión.</small></button></div>
-  <div class="paso lleno"><button class="estado" type="button" data-filtro="En estudio" aria-pressed="false"><span class="n warn">22</span><span class="pill warn">En estudio</span><small>El proyecto tiene fecha de resolución y se estudia en el Fondo y su Comité Asesor.</small></button></div>
+  <div class="paso lleno"><button class="estado" type="button" data-filtro="En estudio" aria-pressed="false"><span class="n warn">23</span><span class="pill warn">En estudio</span><small>El proyecto tiene fecha de resolución y se estudia en el Fondo y su Comité Asesor.</small></button></div>
   <div class="paso lleno"><button class="estado" type="button" data-filtro="Aprobado" aria-pressed="false"><span class="n ok">374</span><span class="pill ok">Aprobado</span><small>La ayuda está aprobada y en trámite de pago.</small></button></div>
   <div class="paso"><button class="estado cero" type="button" data-filtro="Justificando" aria-pressed="false"><span class="n violet">0</span><span class="pill violet">Justificando</span><small>La ayuda se ha recibido; el proyecto está en marcha y pendiente de su informe final.</small></button></div>
   <div class="paso lleno"><button class="estado" type="button" data-filtro="Cerrado" aria-pressed="false"><span class="n mut">2</span><span class="pill mut">Cerrado</span><small>Solicitud terminada: justificada con su informe final o cerrada sin más trámite.</small></button></div>
@@ -244,15 +244,15 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <h2 id="lista">Proyectos</h2>
 <div class="barra">
   <input type="search" id="q" placeholder="Buscar por número, título, diócesis o país" aria-label="Buscar">
-  <div class="filtro"><span class="flab">Resolución</span><div class="chips" role="group" aria-label="Resolución"><button class="chip" type="button" data-sesion="octubre 2027" data-proxima aria-pressed="false">octubre 2027<em>0</em></button><button class="chip" type="button" data-sesion="abril 2027" aria-pressed="true">abril 2027<em>23</em></button><button class="chip" type="button" data-sesion="octubre 2026" aria-pressed="false">octubre 2026<em>410</em></button><button class="chip" type="button" data-sesion="abril 2026" aria-pressed="false">abril 2026<em>281</em></button><button class="chip" type="button" data-sesion="octubre 2025" aria-pressed="false">octubre 2025<em>0</em></button><button class="chip" type="button" data-sesion="abril 2025" aria-pressed="false">abril 2025<em>0</em></button></div></div>
-  <div class="filtro"><span class="flab">Continente</span><div class="chips" role="group" aria-label="Continente"><button class="chip" type="button" data-cont="" aria-pressed="true">Todos<em>670</em></button><button class="chip" type="button" data-cont="África" aria-pressed="false">África<em>401</em></button><button class="chip" type="button" data-cont="América" aria-pressed="false">América<em>182</em></button><button class="chip" type="button" data-cont="Asia" aria-pressed="false">Asia<em>78</em></button><button class="chip" type="button" data-cont="Europa" aria-pressed="false">Europa<em>9</em></button></div></div>
+  <div class="filtro"><span class="flab">Resolución</span><div class="chips" role="group" aria-label="Resolución"><button class="chip" type="button" data-sesion="octubre 2027" data-proxima aria-pressed="false">octubre 2027<em>0</em></button><button class="chip" type="button" data-sesion="abril 2027" aria-pressed="true">abril 2027<em>24</em></button><button class="chip" type="button" data-sesion="octubre 2026" aria-pressed="false">octubre 2026<em>411</em></button><button class="chip" type="button" data-sesion="abril 2026" aria-pressed="false">abril 2026<em>281</em></button><button class="chip" type="button" data-sesion="octubre 2025" aria-pressed="false">octubre 2025<em>0</em></button><button class="chip" type="button" data-sesion="abril 2025" aria-pressed="false">abril 2025<em>0</em></button></div></div>
+  <div class="filtro"><span class="flab">Continente</span><div class="chips" role="group" aria-label="Continente"><button class="chip" type="button" data-cont="" aria-pressed="true">Todos<em>671</em></button><button class="chip" type="button" data-cont="África" aria-pressed="false">África<em>402</em></button><button class="chip" type="button" data-cont="América" aria-pressed="false">América<em>182</em></button><button class="chip" type="button" data-cont="Asia" aria-pressed="false">Asia<em>78</em></button><button class="chip" type="button" data-cont="Europa" aria-pressed="false">Europa<em>9</em></button></div></div>
 </div>
 <section class="balance" id="balance" data-sin-t aria-live="polite">
   <div class="b-cab"><small id="b-pre"></small><strong id="b-eti">abril 2027</strong><span id="b-cont">Todos los continentes</span></div>
   <dl class="b-cifras" id="b-cifras"></dl>
   <div class="b-barra" id="b-barra"></div>
 </section>
-<p class="contador"><span id="total">670</span> proyectos</p>
+<p class="contador"><span id="total">671</span> proyectos</p>
 <div class="tabla">
 <table>
 <thead><tr><th aria-sort="descending"><button type="button" data-orden="numero">Número</button></th><th>Proyecto</th><th><button type="button" data-orden="diocesis">Diócesis</button></th><th><button type="button" data-orden="pais">País</button></th><th><button type="button" data-orden="estado">Estado</button></th><th title="Reunión del Comité Asesor que estudia el proyecto">Resolución</th><th title="Cantidad asignada sobre la solicitada, en lo aprobado">% asignado</th><th title="Mes en que se cerró la solicitud">Cerrado</th></tr></thead>
@@ -267,6 +267,16 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
       <td class="num"><a href="#12097" title="Ver la ficha de este proyecto">12097</a></td><td><b>Vehículo 4x4 para misión de primera necesidad</b><div class="lugar">Mahagi-Nyoka · Rep. Dem. del Congo</div></td><td>Mahagi-Nyoka</td><td>Rep. Dem. del Congo</td>
       <td><span class="pill ok">Aprobado</span><div class="fechas">Resolución: octubre 2026<br>Asignado: 66 %</div></td>
       <td class="fecha">octubre 2026</td><td class="fecha">66 %</td><td class="fecha">—</td></tr>
+<tr data-estado="En estudio" data-continente="África" data-numero="12001" data-resolucion="abril 2027"
+      data-diocesis="Lubango" data-pais="Angola" data-orden-estado="10" data-res="estudio">
+      <td class="num"><a href="#12001" title="Ver la ficha de este proyecto">12001</a></td><td><b>Prueba de formulario de alta</b><div class="lugar">Lubango · Angola</div></td><td>Lubango</td><td>Angola</td>
+      <td><span class="pill warn">En estudio</span><div class="fechas">Resolución: abril 2027</div></td>
+      <td class="fecha">abril 2027</td><td class="fecha">—</td><td class="fecha">—</td></tr>
+<tr class="hist" data-estado="Aplazado" data-continente="África" data-numero="12001" data-resolucion="octubre 2026"
+      data-diocesis="Lubango" data-pais="Angola" data-orden-estado="15" data-res="aplazado">
+      <td class="num"><a href="#12001" title="Ver la ficha de este proyecto">12001</a></td><td><b>Prueba de formulario de alta</b><div class="lugar">Lubango · Angola</div></td><td>Lubango</td><td>Angola</td>
+      <td><span class="pill warn">Aplazado</span><div class="fechas">Resolución: octubre 2026</div></td>
+      <td class="fecha">octubre 2026</td><td class="fecha">—</td><td class="fecha">—</td></tr>
 <tr data-estado="Aprobado" data-continente="América" data-numero="11983" data-resolucion="octubre 2026"
       data-diocesis="Caracas" data-pais="Venezuela" data-orden-estado="20" data-res="aprobado">
       <td class="num"><a href="#11983" title="Ver la ficha de este proyecto">11983</a></td><td><b>Compra de vehículo para actividades pastorales</b><div class="lugar">Caracas · Venezuela</div></td><td>Caracas</td><td>Venezuela</td>
@@ -3832,7 +3842,7 @@ dialog::backdrop { background: rgba(10,16,34,.55); backdrop-filter: blur(2px); }
 <div class="vacio" id="vacio" hidden>Ningún proyecto coincide con la búsqueda.</div>
 </div>
 </main>
-<footer><div class="wrap">Fondo Nueva Evangelización · <span id="act">Actualizado el 13 de noviembre de 2026</span></div></footer>
+<footer><div class="wrap">Fondo Nueva Evangelización · <span id="act">Actualizado el 14 de noviembre de 2026</span></div></footer>
 <button class="arriba" id="arriba" type="button" aria-label="Volver arriba">↑</button>
 <dialog id="ficha" aria-labelledby="f-tit">
   <div class="f-cab"><span class="f-num" id="f-num"></span><button class="f-x" type="button" id="f-x" aria-label="Cerrar">×</button></div>
